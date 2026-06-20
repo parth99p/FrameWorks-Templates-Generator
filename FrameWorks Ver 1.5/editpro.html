@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+        }
+        .edit-profile-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            width: 100%;
+            text-align: left;
+        }
+        .edit-profile-container h1 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            color: #333;
+            text-align: center;
+        }
+        .edit-profile-container input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+        }
+        .edit-profile-container input:focus {
+            border-color: #1abc9c;
+            outline: none;
+        }
+        .edit-profile-container button {
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            border: none;
+            background-color: #1abc9c;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            box-sizing: border-box;
+        }
+        .edit-profile-container button:hover {
+            background-color: #16a085;
+        }
+        .edit-profile-container button:focus {
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(26, 188, 156, 0.3);
+        }
+        @media (max-width: 500px) {
+            .edit-profile-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="edit-profile-container">
+        <h1>Edit Profile</h1>
+        <input type="text" placeholder="Username" value="">
+        <input type="email" placeholder="Email" value="">
+        <button onclick="location.href='dashboard.html'">Save Changes</button>
+    </div>
+</body>
+</html>

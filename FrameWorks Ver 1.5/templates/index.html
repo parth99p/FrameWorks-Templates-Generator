@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Document</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <!-- Custom Styles -->
+    <style>
+        body {
+            background-color: #f7f9fc;
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            margin-top: 100px;
+        }
+        .card {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .card-header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .form-control {
+            border-radius: 0;
+        }
+        button {
+            background-color: #007bff;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container d-flex justify-content-center">
+        <div class="card w-50">
+            <div class="card-header">
+                Fill the details
+            </div>
+            <div class="card-body">
+                <form action="/generate" method="POST">
+                    <!-- Desired Title input (used by AI to generate a similar title) -->
+                    <div class="form-group">
+                        <label for="desired_title">Desired Title</label>
+                        <input type="text" id="desired_title" name="desired_title" class="form-control" placeholder="Enter your desired title (AI will generate a similar one)" required>
+                    </div>
+
+                    <!-- Description input (used by AI to generate title and content) -->
+                    <div class="form-group">
+                        <label for="description">Document Description</label>
+                        <textarea id="description" name="description" class="form-control" rows="4" placeholder="Enter the description of the document (e.g., offer letter, invitation, etc.)" required></textarea>
+                    </div>
+
+                    <!-- Date input -->
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" class="form-control" required>
+                    </div>
+
+                    <!-- Signatory input -->
+                    <div class="form-group">
+                        <label for="signatory">Signatory</label>
+                        <input type="text" id="signatory" name="signatory" class="form-control" placeholder="Enter the name of the person signing the document" required>
+                    </div>
+
+                    <!-- Submit button -->
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-block">Generate Document</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; Document Generator
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>

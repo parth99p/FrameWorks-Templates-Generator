@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: url('backgg.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+        .create-account-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .create-account-container h1 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            text-align: center;
+        }
+        .create-account-container input {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #bdc3c7;
+        }
+        .create-account-container button {
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            background-color: #e67e22;
+            color: white;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 5px;
+        }
+        .create-account-container p {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="create-account-container">
+        <h1>Create Account</h1>
+        <input type="text" placeholder="Username">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button onclick="location.href='dashboard.html'">Create Account</button>
+        <p>Already have an account? <a href="signin.html">Sign in</a></p>
+    </div>
+</body>
+</html>
